@@ -5,19 +5,31 @@
   <meta name="viewport" content="width=device-width, initial-scale=1.0" />
   <title>SecureHome | نمونه طراحی سایت</title>
   <link rel="stylesheet" href="style.css" />
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.7.2/css/all.min.css">
 </head>
 <body>
 
 <header class="hero">
   <nav class="navbar">
-    <div class="logo"><span>🛡</span> Secure<span>Home</span></div>
-    <div class="nav-links">
-      <a href="#">صفحه اصلی</a>
-      <a href="#services">خدمات</a>
-      <a href="#projects">نمونه پروژه‌ها</a>
-      <a href="#about">درباره ما</a>
+    <div class="logo">
+        <i class="fa-solid fa-shield-halved"></i>
+            Almon<span>security</span>
     </div>
-    <a href="#contact" class="btn dark">درخواست مشاوره</a>
+    <div class="nav-links" id="navLinks">
+        <a href="index.html">صفحه اصلی</a>
+        <a href="index.html#services">خدمات</a>
+        <a href="index.html#projects">نمونه پروژه‌ها</a>
+        <a href="about.html">درباره ما</a>
+        <a href="contact.html">تماس با ما</a>
+    </div>
+
+    <button class="menu-toggle" id="menuToggle" aria-label="باز کردن منو">
+  ☰
+</button>
+
+    <a href="contact.html" class="btn dark">
+        درخواست مشاوره
+    </a>
   </nav>
 
   <div class="hero-content">
@@ -34,7 +46,7 @@
     </div>
 
     <div class="hero-image">
-      <div class="camera-card">📹</div>
+      <div class="camera-card"><i class="fa-solid fa-camera"></i></div>
       <div class="house-card"></div>
     </div>
   </div>
@@ -46,21 +58,25 @@
 
   <div class="cards">
     <div class="card">
-      <div class="icon">📹</div>
+      <div class="icon"><i class="fa-solid fa-camera"></i></div>
       <h3>دوربین مداربسته</h3>
       <p>نصب دوربین‌های HD با امکان مشاهده آنلاین از موبایل.</p>
     </div>
 
     <div class="card">
-      <div class="icon">🚨</div>
-      <h3>دزدگیر اماکن</h3>
-      <p>سیستم هشدار هوشمند با قابلیت کنترل از راه دور.</p>
+        <div class="icon">
+            <i class="fa-solid fa-bell"></i>
+        </div>
+        <h3>دزدگیر اماکن</h3>
+        <p>سیستم هشدار هوشمند با قابلیت کنترل از راه دور.</p>
     </div>
 
     <div class="card">
-      <div class="icon">🚪</div>
-      <h3>جک پارکینگ</h3>
-      <p>نصب جک پارکینگ با برندهای معتبر و گارانتی خدمات.</p>
+        <div class="icon">
+            <i class="fa-solid fa-warehouse"></i>
+        </div>
+        <h3>جک پارکینگ</h3>
+        <p>نصب جک پارکینگ با برندهای معتبر و گارانتی خدمات.</p>
     </div>
   </div>
 </section>
@@ -70,22 +86,30 @@
 
   <div class="features">
     <div class="feature">
-      <span>🎧</span>
+      <span>
+        <i class="fa-solid fa-headset"></i>
+      </span>
       <h3>پشتیبانی ۲۴/۷</h3>
       <p>پاسخ‌گویی سریع و پیگیری بعد از اجرا.</p>
     </div>
     <div class="feature">
-      <span>🛡</span>
+      <span>
+        <i class="fa-solid fa-shield"></i>
+      </span>
       <h3>تضمین کیفیت</h3>
       <p>استفاده از تجهیزات معتبر و نصب اصولی.</p>
     </div>
     <div class="feature">
-      <span>🏅</span>
+      <span>
+        <i class="fa-solid fa-medal"></i>
+      </span>
       <h3>نصب تخصصی</h3>
       <p>اجرای استاندارد برای خانه و کسب‌وکار.</p>
     </div>
     <div class="feature">
-      <span>💰</span>
+      <span>
+        <i class="fa-solid fa-sack-dollar"></i>
+      </span>
       <h3>قیمت منصفانه</h3>
       <p>پیشنهاد مناسب بر اساس نیاز واقعی مشتری.</p>
     </div>
@@ -120,7 +144,7 @@
 </section>
 
 <section class="stats">
-  <div><strong>۵+</strong><p>سال سابقه</p></div>
+  <div><strong>+20</strong><p>سال سابقه</p></div>
   <div><strong>۳۵۰+</strong><p>پروژه موفق</p></div>
   <div><strong>۲۴/۷</strong><p>پشتیبانی فعال</p></div>
   <div><strong>۱۰۰٪</strong><p>رضایت مشتری</p></div>
@@ -135,9 +159,14 @@
 </section>
 
 <footer>
-  <div class="logo"><span>🛡</span> Secure<span>Home</span></div>
-  <p>تمامی حقوق این سایت متعلق به SecureHome می‌باشد.</p>
+  <div class="logo">
+    <i class="fa-solid fa-shield-halved"></i>
+     Almon<span>security systems</span>
+  </div>
+  <p>تمامی حقوق این سایت متعلق به Almon security می‌باشد.</p>
 </footer>
+
+    <script src="script.js"></script>
 
 </body>
 </html>
