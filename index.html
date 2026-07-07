@@ -3,7 +3,7 @@
 <head>
   <meta charset="UTF-8" />
   <meta name="viewport" content="width=device-width, initial-scale=1.0" />
-  <title>SecureHome | نمونه طراحی سایت</title>
+  <title>Almon security systems</title>
   <link rel="stylesheet" href="style.css" />
   <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.7.2/css/all.min.css">
 </head>
@@ -11,43 +11,72 @@
 
 <header class="hero">
   <nav class="navbar">
-    <div class="logo">
-        <i class="fa-solid fa-shield-halved"></i>
-            Almon<span>security</span>
-    </div>
-    <div class="nav-links" id="navLinks">
-        <a href="index.html">صفحه اصلی</a>
-        <a href="index.html#services">خدمات</a>
-        <a href="index.html#projects">نمونه پروژه‌ها</a>
-        <a href="about.html">درباره ما</a>
-        <a href="contact.html">تماس با ما</a>
-    </div>
-
-    <button class="menu-toggle" id="menuToggle" aria-label="باز کردن منو">
-  ☰
-</button>
-
-    <a href="contact.html" class="btn dark">
-        درخواست مشاوره
+    <a href="index.html" class="brand-logo" aria-label="صفحه اصلی آلمون">
+      <img src="pictures/logo 1.png" alt="لوگوی آلمون سیکیوریتی">
     </a>
+
+    <div class="nav-links" id="navLinks">
+      <a href="index.html">صفحه اصلی</a>
+      <a href="index.html#services">خدمات</a>
+      <div class="nav-item has-dropdown">
+        <a href="products.html" class="dropdown-toggle">محصولات <i class="fa-solid fa-chevron-down"></i></a>
+        <div class="dropdown-menu">
+          <div class="dropdown-group">
+            <a href="products.html#ready-security-packs" class="dropdown-heading">پک های امنیتی آماده</a>
+            <a href="products.html#economic-pack">پک اقتصادی</a>
+            <a href="products.html#home-villa-pack">پک خانگی / ویلایی</a>
+            <a href="products.html#shop-office-pack">پک فروشگاهی / اداری</a>
+          </div>
+          <div class="dropdown-group">
+            <a href="products.html#cameras" class="dropdown-heading">دوربین</a>
+            <a href="products.html#wifi-camera">دوربین وای فای</a>
+            <a href="products.html#ip-camera">دوربین تحت شبکه IP</a>
+            <a href="products.html#outdoor-night-camera">دوربین دید در شب / Outdoor</a>
+          </div>
+          <div class="dropdown-group">
+            <a href="products.html#alarms" class="dropdown-heading">دزدگیر</a>
+            <a href="products.html#sim-alarm">دزدگیر سیم کارتی</a>
+            <a href="products.html#wireless-alarm">دزدگیر بی سیم</a>
+            <a href="products.html#motion-sensor-alarm">دزدگیر با سنسور حرکتی</a>
+          </div>
+          <div class="dropdown-group">
+            <a href="products.html#parking-gates" class="dropdown-heading">جک</a>
+            <a href="products.html#single-leaf-gate">جک پارکینگ تک لنگه</a>
+            <a href="products.html#double-leaf-gate">جک پارکینگ دولنگه</a>
+            <a href="products.html#sliding-gate-motor">موتور ریلی</a>
+          </div>
+        </div>
+      </div>
+      <a href="projects.html">نمونه پروژه‌ها</a>
+      <a href="about.html">درباره ما</a>
+      <a href="contact.html">تماس با ما</a>
+    </div>
+
+    <button class="menu-toggle" id="menuToggle" aria-label="باز کردن منو">☰</button>
+
+    <a href="contact.html#consultation-form" class="btn dark">درخواست مشاوره</a>
   </nav>
 
   <div class="hero-content">
     <div class="hero-text">
       <h1>نصب و راه‌اندازی <br><span>سیستم‌های امنیتی</span><br> برای خانه و کسب‌وکار</h1>
       <p>
-        طراحی یک لندینگ‌پیج حرفه‌ای برای معرفی خدمات دوربین مداربسته،
-        دزدگیر اماکن و جک پارکینگ با تمرکز بر اعتماد، سادگی و اقدام سریع کاربر.
+        
+        نصب دوربین مداربسته، دزدگیر اماکن و جک پارکینگ در کرج و تهران .
+        <br>
+        بازدید، مشاوره و طراحی سیستم امنیتی متناسب با خانه، مغازه یا کارخانه شما.
       </p>
       <div class="hero-buttons">
         <a href="#services" class="btn gold">مشاهده خدمات</a>
-        <a href="#contact" class="btn outline">تماس با ما</a>
+        <a href="contact.html#consultation-form" class="btn outline">تماس با ما</a>
       </div>
     </div>
 
     <div class="hero-image">
       <div class="camera-card"><i class="fa-solid fa-camera"></i></div>
-      <div class="house-card"></div>
+      <div class="house-card">
+      
+      </div>
     </div>
   </div>
 </header>
@@ -154,16 +183,17 @@
   <div>
     <h2>آماده شروع پروژه هستید؟</h2>
     <p>برای دریافت مشاوره رایگان و بررسی نیاز امنیتی خود با ما تماس بگیرید.</p>
-    <a href="#" class="btn gold">درخواست مشاوره رایگان</a>
+    <a href="contact.html#consultation-form" class="btn gold">
+        درخواست مشاوره رایگان
+    </a>
   </div>
 </section>
 
 <footer>
-  <div class="logo">
-    <i class="fa-solid fa-shield-halved"></i>
-     Almon<span>security systems</span>
-  </div>
-  <p>تمامی حقوق این سایت متعلق به Almon security می‌باشد.</p>
+  <a href="index.html" class="brand-logo footer-logo" aria-label="صفحه اصلی آلمون">
+    <img src="pictures/logo 1.png" alt="لوگوی آلمون سکوریتی">
+  </a>
+  <p>تمامی حقوق این سایت متعلق به Almon Security می‌باشد.</p>
 </footer>
 
     <script src="script.js"></script>

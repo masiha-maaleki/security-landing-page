@@ -12,23 +12,50 @@
 
 <header class="page-header">
   <nav class="navbar">
-    <div class="logo">
-        <i class="fa-solid fa-shield-halved"></i>
-            Almon<span>security</span>
-    </div>
-        <div class="nav-links" id="navLinks">
-        <a href="index.html">صفحه اصلی</a>
-        <a href="index.html#services">خدمات</a>
-        <a href="index.html#projects">نمونه پروژه‌ها</a>
-        <a href="about.html">درباره ما</a>
-        <a href="contact.html">تماس با ما</a>
+    <a href="index.html" class="brand-logo" aria-label="صفحه اصلی آلمون">
+      <img src="pictures/logo 1.png" alt="لوگوی آلمون سکوریتی">
+    </a>
+
+    <div class="nav-links" id="navLinks">
+      <a href="index.html">صفحه اصلی</a>
+      <a href="index.html#services">خدمات</a>
+      <div class="nav-item has-dropdown">
+        <a href="products.html" class="dropdown-toggle">محصولات <i class="fa-solid fa-chevron-down"></i></a>
+        <div class="dropdown-menu">
+          <div class="dropdown-group">
+            <a href="products.html#ready-security-packs" class="dropdown-heading">پک های امنیتی آماده</a>
+            <a href="products.html#economic-pack">پک اقتصادی</a>
+            <a href="products.html#home-villa-pack">پک خانگی / ویلایی</a>
+            <a href="products.html#shop-office-pack">پک فروشگاهی / اداری</a>
+          </div>
+          <div class="dropdown-group">
+            <a href="products.html#cameras" class="dropdown-heading">دوربین</a>
+            <a href="products.html#wifi-camera">دوربین وای فای</a>
+            <a href="products.html#ip-camera">دوربین تحت شبکه IP</a>
+            <a href="products.html#outdoor-night-camera">دوربین دید در شب / Outdoor</a>
+          </div>
+          <div class="dropdown-group">
+            <a href="products.html#alarms" class="dropdown-heading">دزدگیر</a>
+            <a href="products.html#sim-alarm">دزدگیر سیم کارتی</a>
+            <a href="products.html#wireless-alarm">دزدگیر بی سیم</a>
+            <a href="products.html#motion-sensor-alarm">دزدگیر با سنسور حرکتی</a>
+          </div>
+          <div class="dropdown-group">
+            <a href="products.html#parking-gates" class="dropdown-heading">جک</a>
+            <a href="products.html#single-leaf-gate">جک پارکینگ تک لنگه</a>
+            <a href="products.html#double-leaf-gate">جک پارکینگ دولنگه</a>
+            <a href="products.html#sliding-gate-motor">موتور ریلی</a>
+          </div>
+        </div>
+      </div>
+      <a href="projects.html">نمونه پروژه‌ها</a>
+      <a href="about.html">درباره ما</a>
+      <a href="contact.html">تماس با ما</a>
     </div>
 
-    <button class="menu-toggle" id="menuToggle" aria-label="باز کردن منو">
-     ☰
-    </button>
+    <button class="menu-toggle" id="menuToggle" aria-label="باز کردن منو">☰</button>
 
-    <a href="contact.html" class="btn dark">درخواست مشاوره</a>
+    <a href="contact.html#consultation-form" class="btn dark">درخواست مشاوره</a>
   </nav>
 
   <div class="page-title">
@@ -38,6 +65,7 @@
       برای دریافت مشاوره، بررسی نیاز امنیتی محل یا هماهنگی بازدید،
       اطلاعات خود را ارسال کنید تا کارشناسان ما با شما تماس بگیرند.
     </p>
+    <a href="#consultation-form" class="btn gold page-title-btn">درخواست مشاوره</a>
   </div>
 </header>
 
@@ -48,6 +76,12 @@
       اگر برای خانه، فروشگاه، ویلا یا محیط کاری خود به سیستم حفاظتی نیاز دارید،
       می‌توانید از طریق فرم تماس یا اطلاعات زیر با ما در ارتباط باشید.
     </p>
+
+    <div class="contact-actions">
+      <a href="tel:09126618112" class="btn dark"><i class="fa-solid fa-phone"></i> تماس مستقیم</a>
+      <a href="https://wa.me/989126618112" class="btn gold" target="_blank" rel="noopener"><i class="fa-brands fa-whatsapp"></i> پیام در واتساپ</a>
+      <a href="https://ble.ir/almon_support" class="btn outline" target="_blank" rel="noopener"><i class="fa-solid fa-comment-dots"></i> پیام در بله</a>
+    </div>
 
     <div class="info-box">
         <span>
@@ -80,23 +114,26 @@
     </div>
   </div>
 
-  <form class="contact-form"
+  <form id="consultation-form" class="contact-form"
       action="https://formspree.io/f/xeewjnpr"
       method="POST">
     <h2>فرم درخواست مشاوره</h2>
 
     <label for="name">نام و نام خانوادگی</label>
-    <input type="text"
-     id="name" 
-     placeholder="مثلاً: علی محمدی"
-     required>
+    <input
+        type="text"
+        id="name"
+        name="name"
+        placeholder="مثلاً: علی محمدی"
+        required>
 
     <label for="phone">شماره تماس</label>
-    <input 
-    type="tel" 
-    id="phone" 
-    placeholder="مثلاً: 09121234567"
-    required>
+    <input
+        type="tel"
+        id="phone"
+        name="phone"
+        placeholder="مثلاً: 09121234567"
+        required>
 
     <label for="service">نوع خدمت مورد نیاز</label>
     <select
@@ -128,11 +165,10 @@ value="درخواست جدید از سایت SecureHome">
 </section>
 
 <footer>
-    <div class="logo">
-      <i class="fa-solid fa-shield-halved"></i>
-        Almon<span>security systems</span>
-    </div>
-  <p>تمامی حقوق این سایت متعلق به SecureHome می‌باشد.</p>
+  <a href="index.html" class="brand-logo footer-logo" aria-label="صفحه اصلی آلمون">
+    <img src="pictures/logo 1.png" alt="لوگوی آلمون سکوریتی">
+  </a>
+  <p>تمامی حقوق این سایت متعلق به Almon Security می‌باشد.</p>
 </footer>
 
     <script src="script.js"></script>
